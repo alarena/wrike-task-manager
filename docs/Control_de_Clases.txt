@@ -1,0 +1,594 @@
+Tarea: Correo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Clases\Correo.cs
+
+Tarea: Resultado.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Clases\Resultado.cs
+
+Tarea: AportacionController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\AportacionController.cs
+
+Tarea: DocumentosController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\DocumentosController.cs
+
+Tarea: ProductosController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\ProductosController.cs
+
+Tarea: SociosController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\SociosController.cs
+
+Tarea: SolicitudAdhesionController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\SolicitudAdhesionController.cs
+
+Tarea: SolicitudesPFNController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\SolicitudesPFNController.cs
+
+Tarea: SolicitudPrestamoController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\SolicitudPrestamoController.cs
+
+Tarea: TiposUsuarioController.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Controllers\TiposUsuarioController.cs
+
+Tarea: Producto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Models\Producto.cs
+
+Tarea: SolicitudesPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Models\SolicitudesPFN.cs
+
+Tarea: SolicitudPrestamo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/Backend\FigloDAFI\FigloDAFIBackend\Models\SolicitudPrestamo.cs
+
+Tarea: Empleado.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\ControlAsistencias\Empleado.cs
+
+Tarea: Documento.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\DigitalDoc\Documento.cs
+
+Tarea: Expediente.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\DigitalDoc\Expediente.cs
+
+Tarea: AnexosPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\AnexosPFN.cs
+
+Tarea: AnexosPFNDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\AnexosPFNDetalle.cs
+
+Tarea: AnexosPFNEmpresa.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\AnexosPFNEmpresa.cs
+
+Tarea: Aportaciones.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Aportaciones.cs
+
+Tarea: CalendarioPrestamo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\CalendarioPrestamo.cs
+
+Tarea: CalendarioPrestamoDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\CalendarioPrestamoDetalle.cs
+
+Tarea: Comite.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Comite.cs
+
+Tarea: CorridaFinanciera.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\CorridaFinanciera.cs
+
+Tarea: Descuentos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Descuentos.cs
+
+Tarea: DescuentoSocios.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\DescuentoSocios.cs
+
+Tarea: Documento.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Documento.cs
+
+Tarea: Empresa.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Empresa.cs
+
+Tarea: Estatus.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Estatus.cs
+
+Tarea: EstatusPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\EstatusPFN.cs
+
+Tarea: Expediente.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Expediente.cs
+
+Tarea: Formato.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Formato.cs
+
+Tarea: FormatoParrafo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\FormatoParrafo.cs
+
+Tarea: Garantia.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Garantia.cs
+
+Tarea: MotivoRechazo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\MotivoRechazo.cs
+
+Tarea: Parentesco.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Parentesco.cs
+
+Tarea: Periodicidad.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Periodicidad.cs
+
+Tarea: Producto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Producto.cs
+
+Tarea: ProductoBeneficiario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\ProductoBeneficiario.cs
+
+Tarea: ProductoDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\ProductoDetalle.cs
+
+Tarea: ProductosCredito.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\ProductosCredito.cs
+
+Tarea: Programa.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Programa.cs
+
+Tarea: PuestoComite.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\PuestoComite.cs
+
+Tarea: Retencion.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Retencion.cs
+
+Tarea: SaldosAcumulados.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SaldosAcumulados.cs
+
+Tarea: SaldosMovimientos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SaldosMovimientos.cs
+
+Tarea: Socio.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Socio.cs
+
+Tarea: SocioProducto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SocioProducto.cs
+
+Tarea: SociosAfiliados.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SociosAfiliados.cs
+
+Tarea: Solicitud.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Solicitud.cs
+
+Tarea: SolicitudesPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SolicitudesPFN.cs
+
+Tarea: SolicitudesPFNDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SolicitudesPFNDetalle.cs
+
+Tarea: SolicitudesPrestamo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SolicitudesPrestamo.cs
+
+Tarea: SolicitudProducto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\SolicitudProducto.cs
+
+Tarea: UsuarioOtro.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\UsuarioOtro.cs
+
+Tarea: Variable.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Variable.cs
+
+Tarea: Banco.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\Nucleo\Banco.cs
+
+Tarea: Empresa.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\Nucleo\Empresa.cs
+
+Tarea: Estado.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\Nucleo\Estado.cs
+
+Tarea: Parametros.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\Nucleo\Parametros.cs
+
+Tarea: Plaza.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\Nucleo\Plaza.cs
+
+Tarea: Usuario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\Nucleo\Usuario.cs
+
+Tarea: RHTrab.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BLL\FigloDafi\Fortia\RHTrab.cs
+
+Tarea: Empleado.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\ControlAsistencias\Empleado.cs
+
+Tarea: Aportaciones.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Aportaciones.cs
+
+Tarea: Comite.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Comite.cs
+
+Tarea: Descuentos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Descuentos.cs
+
+Tarea: DescuentoSocios.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\DescuentoSocios.cs
+
+Tarea: Documento.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Documento.cs
+
+Tarea: Estatus.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Estatus.cs
+
+Tarea: Garantia.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Garantia.cs
+
+Tarea: Parentesco.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Parentesco.cs
+
+Tarea: Periocidad.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Periocidad.cs
+
+Tarea: Producto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDAFI\Producto.cs
+
+Tarea: ProductoBeneficiario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDAFI\ProductoBeneficiario.cs
+
+Tarea: ProductoDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDAFI\ProductoDetalle.cs
+
+Tarea: ProductosCredito.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\ProductosCredito.cs
+
+Tarea: PuestoComite.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\PuestoComite.cs
+
+Tarea: SaldosAcumulados.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\SaldosAcumulados.cs
+
+Tarea: SaldosMovimientos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\SaldosMovimientos.cs
+
+Tarea: Socio.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDAFI\Socio.cs
+
+Tarea: SocioProducto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDAFI\SocioProducto.cs
+
+Tarea: SociosAfiliados.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\SociosAfiliados.cs
+
+Tarea: Solicitud.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDAFI\Solicitud.cs
+
+Tarea: SolicitudesPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\SolicitudesPFN.cs
+
+Tarea: SolicitudesPFNDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\SolicitudesPFNDetalle.cs
+
+Tarea: SolicitudesPrestamo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\SolicitudesPrestamo.cs
+
+Tarea: Banco.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\Nucleo\Banco.cs
+
+Tarea: Usuario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\Nucleo\Usuario.cs
+
+Tarea: RHTrab.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/BOL\FigloDafi\Fortia\RHTrab.cs
+
+Tarea: _Host.cshtml
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Pages\_Host.cshtml
+
+Tarea: Index.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Pages\Index.razor
+
+Tarea: ProcesarArchivoXML.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\AdministracionGeneral\Views\ProcesarArchivoXML.razor.cs
+
+Tarea: CalendarioAnualPrestamos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\CalendarioAnualPrestamos.cs
+
+Tarea: CatalogoComiteFigloDAFI.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\CatalogoComiteFigloDAFI.cs
+
+Tarea: ConfirmacionDescuentos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\ConfirmacionDescuentos.cs
+
+Tarea: GeneracionDescuentos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\GeneracionDescuentos.cs
+
+Tarea: RevisionSolicitudesPrestamos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\RevisionSolicitudesPrestamos.cs
+
+Tarea: AnexoPagoFueraNomina.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\AnexoPagoFueraNomina.razor.cs
+
+Tarea: CalendarioAnualPrestamos.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\CalendarioAnualPrestamos.razor.cs
+
+Tarea: CatalogoComiteFigloDAFI.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\CatalogoComiteFigloDAFI.razor.cs
+
+Tarea: CatalogoProductos.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\CatalogoProductos.razor
+
+Tarea: CatalogoProductos.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\CatalogoProductos.razor.cs
+
+Tarea: ConfiguracionCorreo.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\ConfiguracionCorreo.razor
+
+Tarea: ConfirmacionDescuentos.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\ConfirmacionDescuentos.razor
+
+Tarea: ConfirmacionDescuentos.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\ConfirmacionDescuentos.razor.cs
+
+Tarea: GeneracionDescuentos.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\GeneracionDescuentos.razor
+
+Tarea: GeneracionDescuentos.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\GeneracionDescuentos.razor.cs
+
+Tarea: PagoFueraNomina.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\PagoFueraNomina.razor
+
+Tarea: PagoFueraNomina.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\PagoFueraNomina.razor.cs
+
+Tarea: RevisionAdhesiones.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\RevisionAdhesiones.razor.cs
+
+Tarea: RevisionSolicitudesPagoFueraNomina.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\RevisionSolicitudesPagoFueraNomina.razor
+
+Tarea: RevisionSolicitudesPagoFueraNomina.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\RevisionSolicitudesPagoFueraNomina.razor.cs
+
+Tarea: RevisionSolicitudesPrestamos.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\RevisionSolicitudesPrestamos.razor
+
+Tarea: RevisionSolicitudesPrestamos.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\RevisionSolicitudesPrestamos.razor.cs
+
+Tarea: AsignacionComiteFigloDAFI.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\Modals\AsignacionComiteFigloDAFI.cs
+
+Tarea: ConfirmacionPagoFueraNomina.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\Modals\ConfirmacionPagoFueraNomina.cs
+
+Tarea: ModalProductoAportacionesOrdinarias.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\Modals\ModalProductoAportacionesOrdinarias.cs
+
+Tarea: ModalProductosGastosFunerarios.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\Modals\ModalProductosGastosFunerarios.cs
+
+Tarea: ModalProductosRubrosFiglo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\Modals\ModalProductosRubrosFiglo.cs
+
+Tarea: ModalProductoTesorerias.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Models\Modals\ModalProductoTesorerias.cs
+
+Tarea: AgregarEditarParentesco.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\AgregarEditarParentesco.razor
+
+Tarea: AgregarEditarParentesco.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\AgregarEditarParentesco.razor.cs
+
+Tarea: AsignacionComiteFigloDAFI.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\AsignacionComiteFigloDAFI.razor
+
+Tarea: AsignacionComiteFigloDAFI.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\AsignacionComiteFigloDAFI.razor.cs
+
+Tarea: ConfirmacionPagoFueraNomina.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ConfirmacionPagoFueraNomina.razor
+
+Tarea: ConfirmacionPagoFueraNomina.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ConfirmacionPagoFueraNomina.razor.cs
+
+Tarea: ModalBusquedaEmpleados.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalBusquedaEmpleados.razor
+
+Tarea: ModalBusquedaEmpleados.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalBusquedaEmpleados.razor.cs
+
+Tarea: ModalBusquedaPuestos.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalBusquedaPuestos.razor
+
+Tarea: ModalDatosSolicitud.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalDatosSolicitud.razor.cs
+
+Tarea: ModalDocumentoBeneficiario.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalDocumentoBeneficiario.razor
+
+Tarea: ModalMantenimientoDocumentos.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalMantenimientoDocumentos.razor.cs
+
+Tarea: ModalMotivoRechazo.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalMotivoRechazo.razor
+
+Tarea: ModalMotivoRechazoPFN.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalMotivoRechazoPFN.razor
+
+Tarea: ModalMotivosRechazoDepositoPFN.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalMotivosRechazoDepositoPFN.razor
+
+Tarea: ModalMotivosRechazoDepositoPFN.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalMotivosRechazoDepositoPFN.razor.cs
+
+Tarea: ModalMotivosRechazoSolicitudPrestamo.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalMotivosRechazoSolicitudPrestamo.razor.cs
+
+Tarea: ModalProductoAportacionesOrdinarias.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductoAportacionesOrdinarias.razor
+
+Tarea: ModalProductoAportacionesOrdinarias.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductoAportacionesOrdinarias.razor.cs
+
+Tarea: ModalProductosGastosFunerarios.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductosGastosFunerarios.razor
+
+Tarea: ModalProductosGastosFunerarios.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductosGastosFunerarios.razor.cs
+
+Tarea: ModalProductosRubrosFiglo.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductosRubrosFiglo.razor
+
+Tarea: ModalProductosRubrosFiglo.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductosRubrosFiglo.razor.cs
+
+Tarea: ModalProductoTesorerias.razor
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductoTesorerias.razor
+
+Tarea: ModalProductoTesorerias.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalProductoTesorerias.razor.cs
+
+Tarea: ModalRechazarAdhesiones.razor.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Areas\FigloDafi\Views\Modals\ModalRechazarAdhesiones.razor.cs
+
+Tarea: FolderProfile.pubxml
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAFI_RH\Properties\PublishProfiles\FolderProfile.pubxml
+
+Tarea: Empleado.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\ControlAsistencias\Empleado.cs
+
+Tarea: Documento.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\DigitalDoc\Documento.cs
+
+Tarea: Expediente.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\DigitalDoc\Expediente.cs
+
+Tarea: AnexosPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\AnexosPFN.cs
+
+Tarea: AnexosPFNDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\AnexosPFNDetalle.cs
+
+Tarea: Aportaciones.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Aportaciones.cs
+
+Tarea: CalendarioPrestamo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\CalendarioPrestamo.cs
+
+Tarea: CalendarioPrestamoDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\CalendarioPrestamoDetalle.cs
+
+Tarea: Comite.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Comite.cs
+
+Tarea: CorridaFinanciera.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\CorridaFinanciera.cs
+
+Tarea: Descuentos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Descuentos.cs
+
+Tarea: DescuentoSocios.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\DescuentoSocios.cs
+
+Tarea: Documento.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Documento.cs
+
+Tarea: Empresa.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Empresa.cs
+
+Tarea: Estatus.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Estatus.cs
+
+Tarea: EstatusPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\EstatusPFN.cs
+
+Tarea: Formato.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Formato.cs
+
+Tarea: FormatoParrafo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\FormatoParrafo.cs
+
+Tarea: Garantia.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Garantia.cs
+
+Tarea: MotivoRechazo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\MotivoRechazo.cs
+
+Tarea: Parentesco.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Parentesco.cs
+
+Tarea: Periodicidad.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Periodicidad.cs
+
+Tarea: Producto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Producto.cs
+
+Tarea: ProductoBeneficiario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\ProductoBeneficiario.cs
+
+Tarea: ProductoDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\ProductoDetalle.cs
+
+Tarea: ProductosCredito.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\ProductosCredito.cs
+
+Tarea: PuestoComite.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\PuestoComite.cs
+
+Tarea: Retencion.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Retencion.cs
+
+Tarea: SaldosAcumulados.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SaldosAcumulados.cs
+
+Tarea: SaldosMovimientos.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SaldosMovimientos.cs
+
+Tarea: Socio.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Socio.cs
+
+Tarea: SocioProducto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SocioProducto.cs
+
+Tarea: SociosAfiliados.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SociosAfiliados.cs
+
+Tarea: Solicitud.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Solicitud.cs
+
+Tarea: SolicitudesPFN.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SolicitudesPFN.cs
+
+Tarea: SolicitudesPFNDetalle.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SolicitudesPFNDetalle.cs
+
+Tarea: SolicitudesPrestamo.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SolicitudesPrestamo.cs
+
+Tarea: SolicitudInformacion.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SolicitudInformacion.cs
+
+Tarea: SolicitudProducto.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\SolicitudProducto.cs
+
+Tarea: TipoUsuario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\TipoUsuario.cs
+
+Tarea: UsuarioOtro.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\UsuarioOtro.cs
+
+Tarea: Variable.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Variable.cs
+
+Tarea: Banco.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Banco.cs
+
+Tarea: Empresa.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Empresa.cs
+
+Tarea: Estado.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Estado.cs
+
+Tarea: Municipio.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Municipio.cs
+
+Tarea: Parametros.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Parametros.cs
+
+Tarea: Plaza.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Plaza.cs
+
+Tarea: Usuario.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\Nucleo\Usuario.cs
+
+Tarea: RHTrab.cs
+Descripción: Ruta TFS: $/Bifurcaciones SARH/DAL\FigloDafi\Fortia\RHTrab.cs
+
