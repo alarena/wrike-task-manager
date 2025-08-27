@@ -1,0 +1,8 @@
+# Entornos
+.env
+__pycache__/
+*.pyc
+
+# Documentos locales
+docs/*.txt
+.env
